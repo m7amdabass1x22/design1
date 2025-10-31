@@ -1,0 +1,424 @@
+
+@font-face {
+    font-family: OpenSans;
+    src: url(./fonts/static/OpenSans-Medium.ttf);
+} 
+@font-face {
+    font-family: MontserratAlternates;
+    src: url(./fonts/MontserratAlternates-Light.ttf)
+}
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+    width: 100%;
+display: flex;
+flex-direction: column;
+padding: 0 0px;
+justify-content: center;
+align-items: center;
+}
+.section{
+width: 100%;
+
+
+
+display: flex;
+justify-content: center;
+
+}
+.continer{
+width: 100%;
+/* background-color: blue; */
+padding: 10px 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 800px;
+}
+.logo{
+
+margin-right: 30px;
+
+}
+.text-items{
+    
+    /* background-color: #96bfe5; */
+padding: 20px 50px;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+gap: 30px;
+}
+a{
+    width: 10%;
+font-size: 16px;
+    color: #111111;
+font-weight: 100px;
+font-family: OpenSans;
+/* padding: 0 30px; */
+/* margin-left: 20px; */
+}
+a.About{
+    width: 15%;
+
+  color: #96bfe5;
+font-weight: 100px;
+font-family: OpenSans;
+padding: 0 30px;
+
+/* margin-left: 20px; */
+
+
+}
+.contener2{
+width: 100%;
+/* background-color: aqua; */
+padding: 10px 20px;
+display: flex;
+flex-direction: column;
+margin-top: 20px;
+}
+h1{
+font-family: OpenSans;
+font-style: normal;
+font-size: 40px;
+font-weight: 100;
+
+margin-left: 10px;
+
+}
+.pragraf{
+
+width: 100%;
+/* background-color: aqua; */
+height: 100%;
+padding: 10px 10px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+
+}
+
+.text-items2{
+display: flex;
+
+
+
+}
+.contener2 h2{
+font-family: OpenSans;
+font-style: normal;
+font-size: 15px;
+/* margin-left: px; */
+padding: 10px 10px;
+
+}
+img{
+    border: 25%;
+border-radius: 10px;
+
+
+
+
+}
+.pragrafes{
+display: flex;
+flex-direction: column;
+
+
+}
+.pragrafe1{
+font-weight: 600;
+font-family: MontserratAlternates;
+font-style: normal;
+font-size: 2rem;
+
+padding: 10px 10px;
+
+
+}
+
+.pragrafe2{
+font-weight: 500;
+font-family: MontserratAlternates;
+font-style: normal;
+font-size: 1.29rem;
+
+padding: 10px 10px;
+
+
+}
+.counter{
+width: 95%;
+height: 30vh;
+background-color: black;
+flex-direction: row;
+display: flex;
+justify-content: center;
+align-items: center;
+/* padding: 30px 0; */
+margin-top: 80px;
+
+}
+.box{
+width: 70%;
+height: 40vh;
+
+font-size: 4em;
+/* background-color: #96bfe5; */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+/* border: grey solid 1px; */
+}
+
+.number{
+color: white;
+margin-top: 60px;
+
+
+}
+p{
+    color: white;
+font-size: 1.6rem;
+
+
+}
+
+
+.info{
+    padding: 50px  30px;
+width: 100%;
+height: 60vh;
+/* background-color: rgb(199, 117, 10); */
+/* background-color: #111111; */
+
+}
+.head-info{
+font-family: OpenSans;
+font-style: normal;
+font-size: 15px;
+/* margin-left: 400px; */
+padding: 10px 10px;
+}
+
+
+.information{
+
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+
+}
+.pre{
+width: 50%;
+height: 30vh;
+}
+h3{
+font-family: MontserratAlternates;
+font-style: normal;
+font-size: 2rem;
+/* margin-left: 400px; */
+padding: 10px 10px;
+
+
+
+}
+p{
+color: #999999;
+font-weight: 600;
+font-family: MontserratAlternates;
+font-style: normal;
+font-size: 1.29rem;
+
+padding: 50px 10px;
+
+
+}
+.teams{
+width: 95%;
+height: 40vh;
+/* background-color: rgb(16, 112, 196); */
+margin-top: 100px;
+
+
+}
+.teams h2{
+font-family: OpenSans;
+font-style: normal;
+font-size: 25px;
+/* margin-left: 400px; */
+padding: 10px 10px;
+
+
+
+}
+.teams h1{
+font-family: OpenSans;
+font-style: normal;
+font-size: 50px;
+/* margin-left: 400px; */
+padding: 10px 10px;
+}
+.person-info{
+display: flex;
+flex-direction: column;
+
+
+}
+
+
+
+.photos{
+    width: 100%;
+height: 30vh;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 100px;
+
+
+}
+.person{
+width: 100%;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+/* padding: 0 100px; */
+
+}
+
+
+
+.teacher{
+width: 100%;
+height: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+
+}
+.id{
+
+width: 30%;
+height: 100%;
+
+}
+
+
+
+.names{
+width: 90%;
+height: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 30px 0px;
+margin-left: 35px;
+}
+.name{
+    width: 22%;
+font-family: OpenSans;
+font-size: 1.8rem;
+
+
+
+}
+.phone{
+
+width: 90%;
+height: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 30px 0px;
+
+}
+.phone-nomber{
+
+ width: 22%;
+
+font-size: 1.5rem;
+
+font-family: MontserratAlternates;
+}
+
+
+.login{
+
+
+width: 95%;
+height: 40vh;
+background-color: black;
+flex-direction: row;
+display: flex;
+justify-content: space-between;
+align-items: center;
+/* padding: 30px 0; */
+margin-top: 400px;
+
+
+}
+.login-des{
+    width: 40%;
+color: white;
+margin-left: 50px;
+padding: 0 30px;
+font-size: 3rem;
+
+font-family: MontserratAlternates;
+
+font-weight: 300;
+}
+.login-tools{
+width: 60%;
+
+display: flex;
+flex-direction: column;
+
+
+
+}
+label{
+color: white;
+padding: 20px 0;
+font-family: OpenSans;
+
+}
+input{
+
+width: 90%;
+height: 50px;
+
+
+}
+.button{
+width: 9;
+height: 40px;
+padding: 40px 0;
+margin-bottom: 40px;
+
+}
+footer{
+width: 100%;
+margin-top: 70px;
+background-color: #333333;
+height: 50vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.end-text{
+color: white;
+width: 30%;
+
+}
